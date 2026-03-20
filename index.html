@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Nexus | CloudCorp Enterprise</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo-container">
+            <div class="logo-brand">
+                <div class="logo-icon">
+                    <i data-lucide="shield-check" size="24"></i>
+                </div>
+                <span>Nexus</span>
+            </div>
+        </div>
+
+        <nav class="nav-group">
+            <a href="#" class="nav-link active">
+                <i data-lucide="layout-grid" size="18"></i>
+                Security Hub
+            </a>
+            <a href="#" class="nav-link">
+                <i data-lucide="package-search" size="18"></i>
+                Asset Inventory
+            </a>
+            <a href="#" class="nav-link">
+                <i data-lucide="key-round" size="18"></i>
+                IAM Inspector
+            </a>
+            <a href="#" class="nav-link">
+                <i data-lucide="database" size="18"></i>
+                Bucket Auditor
+            </a>
+            <a href="#" class="nav-link">
+                <i data-lucide="radio-tower" size="18"></i>
+                Threat Intelligence
+            </a>
+            <div style="margin-top: 2rem; padding: 0 1rem;">
+                <span style="font-size: 0.7rem; color: var(--slate-400); font-weight: 800; text-transform: uppercase;">Organization</span>
+            </div>
+            <a href="#" class="nav-link">
+                <i data-lucide="settings" size="18"></i>
+                Governance
+            </a>
+        </nav>
+
+        <div style="margin-top: auto; padding: 1rem; background: var(--slate-50); border-radius: 1rem;">
+            <p style="font-size: 0.75rem; font-weight: 700; color: var(--forest-primary);">Premium Plan</p>
+            <p style="font-size: 0.65rem; color: var(--slate-600);">Enterprise Security Active</p>
+        </div>
+    </aside>
+
+    <main class="main-wrapper">
+        <header class="top-bar">
+            <div class="title-section fade-in">
+                <h1>Infrastructure Health</h1>
+                <p>Real-time security posture via CloudCorp SDN</p>
+            </div>
+
+            <div class="status-badge fade-in">
+                <div class="pulse-dot"></div>
+                Cloud Sync: Active
+            </div>
+        </header>
+
+        <section class="dashboard-grid">
+            <!-- Counter Widgets -->
+            <div class="stat-group">
+                <div class="widget fade-in stagger-1">
+                    <span class="widget-title">Security Score</span>
+                    <span class="widget-value">94.8</span>
+                    <div class="widget-subtext text-positive">
+                        <i data-lucide="arrow-up-right" size="14"></i> +2.4% vs last scan
+                    </div>
+                </div>
+                <div class="widget fade-in stagger-2">
+                    <span class="widget-title">Active Alerts</span>
+                    <span class="widget-value">12</span>
+                    <div class="widget-subtext text-warning">
+                        <i data-lucide="alert-circle" size="14"></i> 3 Priority High
+                    </div>
+                </div>
+                <div class="widget fade-in stagger-3">
+                    <span class="widget-title">Assets Scanned</span>
+                    <span class="widget-value">4.2k</span>
+                    <div class="widget-subtext">
+                        <i data-lucide="refresh-cw" size="14"></i> Updated 4m ago
+                    </div>
+                </div>
+                <div class="widget fade-in">
+                    <span class="widget-title">Cloud Regions</span>
+                    <span class="widget-value">08</span>
+                    <div class="widget-subtext">
+                        <i data-lucide="globe" size="14"></i> Primary: ap-south-1
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dynamic Feed -->
+            <div class="widget col-8 fade-in stagger-1">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.1rem; font-weight: 800;">Real-time Threat Activity</h3>
+                    <button style="padding: 0.5rem 1rem; background: var(--forest-primary); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 0.8rem;">
+                        Export Logs
+                    </button>
+                </div>
+                <div id="threat-feed">
+                    <!-- Loaded by JS -->
+                </div>
+            </div>
+
+            <!-- Compliance Card -->
+            <div class="widget col-4 fade-in stagger-2">
+                <h3 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 1.5rem;">Compliance Posture</h3>
+                
+                <div style="margin-bottom: 2rem;">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700;">
+                        <span>SOC2 Compliance</span>
+                        <span>82%</span>
+                    </div>
+                    <div class="meter-container">
+                        <div class="meter-fill" style="width: 82%;"></div>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 2rem;">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700;">
+                        <span>GDPR Readiness</span>
+                        <span>64%</span>
+                    </div>
+                    <div class="meter-container">
+                        <div class="meter-fill" style="width: 64%; background: var(--forest-accent);"></div>
+                    </div>
+                </div>
+
+                <div style="padding-top: 1rem; border-top: 1px solid var(--slate-100);">
+                    <div style="display: flex; align-items: center; gap: 8px; color: var(--slate-600); font-size: 0.85rem; margin-bottom: 8px;">
+                        <i data-lucide="check-circle-2" size="16" color="#10b981"></i> Root MFA Enabled
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 8px; color: var(--slate-600); font-size: 0.85rem; margin-bottom: 8px;">
+                        <i data-lucide="check-circle-2" size="16" color="#10b981"></i> CloudTrail Active
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 8px; color: var(--slate-600); font-size: 0.85rem;">
+                        <i data-lucide="x-circle" size="16" color="#ef4444"></i> Public S3 detected
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
